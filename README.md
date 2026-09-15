@@ -2,7 +2,7 @@
 
 ## Java Full-Stack Developer
 
-I'm an IHK-qualified software developer based in Germany, focused on building
+I'm a Java software developer based in Germany, focused on building
 secure and maintainable web applications with **Java, Spring Boot, React, and TypeScript**.
 
 I have hands-on experience designing and developing full-stack applications for clients,
