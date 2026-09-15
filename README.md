@@ -40,7 +40,7 @@ Maven · Docker · Git · GitHub Actions · Postman · SonarQube
 Full-stack blog and content management platform built with **Spring Boot and React**.
 
 - JWT authentication
-- Role-based access for Admin, Author, and User
+- Role-based authorization for USER and ADMIN
 - Rich-text content editing
 - Categories and tags
 - Comments
@@ -51,31 +51,32 @@ Full-stack blog and content management platform built with **Spring Boot and Rea
 
 ### ✅ Task Manager
 
-Full-stack task management application built with **Spring Boot, React, and TypeScript**.
+Full-stack task management application built with **Spring Boot, Spring Security, React, and TypeScript**.
 
-- JWT authentication
-- Task creation and editing
-- Status and priority filtering
+- JWT authentication and authorization
+- Per-user task ownership
+- Task creation, editing, and deletion
+- Status, priority, and category filtering
 - Search functionality
 - REST API
+- JUnit 5 and Mockito tests
 - Docker deployment
 
-➡️ [Backend Repository](https://github.com/CreMarNic/task-manager-api)  
-➡️ [Frontend Repository](https://github.com/CreMarNic/task-manager-frontend)
+➡️ [View Repository](https://github.com/CreMarNic/Task-manager)
 
 ### 🛒 E-Commerce Shop
 
-Full-stack e-commerce application built with **Spring Boot, React, and TypeScript**.
+Full-stack e-commerce application built with **Spring Boot, Spring Security, React, and TypeScript**.
 
-- Product browsing
 - User registration and authentication
-- Shopping cart
-- Checkout
-- Order history
+- Product catalog and shopping cart
+- Checkout and order history
+- Role-based User/Admin authorization
 - REST API
+- Spring Data JPA persistence
+- JUnit 5 and Mockito tests
 
 ➡️ [View Repository](https://github.com/CreMarNic/EcommerceShop)
-
 ---
 
 ## 💼 What I Focus On
