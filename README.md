@@ -64,19 +64,21 @@ Full-stack task management application built with **Spring Boot, Spring Security
 
 ➡️ [View Repository](https://github.com/CreMarNic/Task-manager)
 
-### 🛒 E-Commerce Shop
+### 🛒 EcomMicroservices
 
-Full-stack e-commerce application built with **Spring Boot, Spring Security, React, and TypeScript**.
+E-commerce application built with **Java, Spring Boot microservices, React, TypeScript, and PostgreSQL**.
 
-- User registration and authentication
-- Product catalog and shopping cart
-- Checkout and order history
-- Role-based User/Admin authorization
-- REST API
-- Spring Data JPA persistence
-- JUnit 5 and Mockito tests
+- Independently deployed Account, Catalog, and Order services
+- HTTP communication between services, each owning a separate PostgreSQL database
+- User registration, sign-in, and role-based authorization
+- Product browsing, cart management, demo checkout, and saved order history
+- Docker deployments on Render with PostgreSQL hosted on Neon
+- Backend integration tests with Testcontainers and browser workflow tests with Playwright
 
-➡️ [View Repository](https://github.com/CreMarNic/EcommerceShop)
+➡️ [Live Demo](https://ecom-frontend-oczu.onrender.com) · [View Repository](https://github.com/CreMarNic/EcomMicroservices)
+
+The first request may take a minute while the demo services wake up. Checkout creates a demo order; no payment is collected.
+
 ---
 
 ## 💼 What I Focus On
